@@ -1,0 +1,11 @@
+{
+  "one": {
+    "action": "TAB_NEXT"
+  },
+  "two": {
+    "action": "TAB_PREV"
+  },
+  "hand": {
+    "action": "MEDIA_PLAY_PAUSE"
+  }
+}
